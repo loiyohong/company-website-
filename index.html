@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guangzhou Linghang Technology Co., Ltd.</title>
+    <style>
+        /* CSS Variables */
+        :root {
+            --primary-color: #003366; /* Deep Business Blue */
+            --secondary-color: #0056b3; /* Accent Blue */
+            --bg-color: #f8f9fa; /* Light Gray Background */
+            --text-color: #333333;
+            --white: #ffffff;
+            --border-color: #e1e4e8;
+        }
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Header */
+        header {
+            background-color: var(--white);
+            padding: 1.5rem 1rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        /* Main Content */
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 3rem 1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            width: 100%;
+        }
+
+        .intro-section {
+            margin-bottom: 3rem;
+        }
+
+        .intro-text {
+            font-size: 1.25rem;
+            color: #555;
+            margin-bottom: 0.5rem;
+            font-weight: 300;
+        }
+
+        .intro-text-cn {
+            font-size: 1.1rem;
+            color: #666;
+            font-weight: 400;
+        }
+
+        .product-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            border-top: 4px solid var(--primary-color);
+            max-width: 500px;
+            width: 100%;
+            transition: transform 0.2s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .product-label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #888;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .product-title {
+            color: var(--secondary-color);
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-subtitle {
+            font-size: 1.1rem;
+            color: #666;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 2.5rem 1rem;
+            text-align: center;
+            font-size: 0.9rem;
+            margin-top: auto;
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .contact-item {
+            margin: 0.5rem 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+        }
+
+        footer a {
+            color: #cbd5e0;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        footer a:hover {
+            color: var(--white);
+        }
+
+        .copyright {
+            margin-top: 2rem;
+            opacity: 0.7;
+            font-size: 0.8rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 1rem;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.2rem;
+            }
+            
+            main {
+                padding: 2rem 1rem;
+            }
+            
+            .intro-text {
+                font-size: 1.1rem;
+            }
+
+            .product-card {
+                padding: 1.5rem;
+            }
+            
+            .product-title {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Guangzhou Linghang Technology Co., Ltd.</h1>
+    </header>
+
+    <main>
+        <div class="intro-section">
+            <p class="intro-text">We specialize in digital solutions for the handbag industry.</p>
+            <p class="intro-text-cn">我们专注于箱包行业的数字化解决方案</p>
+        </div>
+
+        <div class="product-card">
+            <span class="product-label">Our Product / 我们的产品</span>
+            <h2 class="product-title">BagQuote Pro</h2>
+            <p class="product-subtitle">Intelligent Bag Quotation System</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="contact-item">
+                <span>Email:</span>
+                <a href="mailto:450118105@qq.com">450118105@qq.com</a>
+            </div>
+            <div class="contact-item">
+                <span>Domain:</span>
+                <span>guangchenghandbag.com</span>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; <script>document.write(new Date().getFullYear())</script> Guangzhou Linghang Technology Co., Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
